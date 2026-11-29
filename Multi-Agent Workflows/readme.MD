@@ -2,11 +2,11 @@
 
 Youtube Video <br>
 🎥 Watch the Video:
-COMING SOON
+https://www.youtube.com/watch?v=gIlSJHRRoj0
 
 Written Tutorial <br>
 📕 Read the Blog:
-COMING SOON
+https://www.matthewdevaney.com/how-to-build-multi-agent-workflows-in-copilot-studio/
 
 ### Supporting Files
 * Loan Application - FILLABLE.pdf: blank loan application form
