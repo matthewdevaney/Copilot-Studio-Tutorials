@@ -1,0 +1,39 @@
+﻿"# Import conversations to test your agent."
+"#"
+"# Limitations"
+"# - 6 question-and-answer pairs max per conversation."
+"# - 20 conversations max."
+"# - 1000 characters max per question, including spaces."
+"#"
+"# Imported columns"
+"# conversationNumber - Identifies each conversation. All questions and responses with the same conversation number will run as a single test case against the agent."
+"# question - The user prompt that the agent will respond to."
+"# response - The reference agent reply. This field is optional. The agent response isn't compared to this reference answer."
+"#"
+"# Test methods"
+"# - Test methods are not included in this template. You can select them after importing the test cases."
+"# - By default, the 'General quality' test method is added to the imported test set."
+"#"
+"# For more details, refer to the documentation: https://go.microsoft.com/fwlink/?linkid=2335991"
+"#"
+"conversationNumber","question","response"
+"1","How does vacation accrue for a full-time regular staff employee at Stanford?","1. Vacation begins accruing in the first month of employment and is credited at the end of each month of service.
+2. For full-time staff, the policy describes approximately 15 days of vacation during the first year, 20 days per year beginning in year 2 through the end of year 9, and 24 days per year beginning in year 10.
+3. The policy uses different accrual calculations for exempt and non-exempt staff."
+"1","Is there a limit on how much unused vacation that full-time employee can accumulate?","1. The maximum vacation accumulation for a full-time employee is 240 hours.
+2. Vacation stops accruing at the maximum and resumes when the employee's balance falls below 240 hours.
+3. Vacation not earned because the employee reached the maximum is not credited later."
+"1","Can the employee use vacation before it has been credited?","1. Employees generally may not use vacation before it has been credited, except they may borrow up to one month's normal accrual to cover otherwise unpaid Winter Closure time."
+"1","What happens to the employee's accrued vacation if they move to another position within the university?","1. An employee who moves to another position within the university forfeits all accumulated vacation and starts with a zero vacation balance."
+"2","How long must a vacant regular staff position generally be posted before Stanford can make an offer?","1. Vacant positions generally must be posted online for at least 10 calendar days and accept applications throughout the posting period.
+2. An offer cannot be made before the posting period expires unless a posting waiver has been approved."
+"2","What if the job code changes while that position is posted?","1. A posted vacant position whose job code changes must be reposted online for at least 10 additional calendar days."
+"2","Can the department request a waiver instead of completing that posting period?","1. Stanford does not allow posting-period waivers; every vacant regular staff position must complete the full posting period without exception."
+"2","Once the department is ready to select a candidate for the position, what reference checks are required before an offer?","1. The hiring supervisor must obtain at least five reference checks before making an offer, and none needs to be from a current or prior supervisor."
+"3","How can a current Stanford employee request a remote work arrangement?","1. A current employee seeking a remote work arrangement should discuss the request with their manager.
+2. The manager reviews the request with the local senior HR Manager and the appropriate senior leader or designee.
+3. If the department believes the arrangement may be suitable, the employee completes a Remote Work Agreement for the manager's review."
+"3","Who needs to sign that agreement if the request is approved?","1. The approved Remote Work Agreement must be signed by the employee, manager, local senior HR Manager, and the appropriate Dean or Associate Dean, Vice or Associate Vice Provost, or Vice or Associate Vice President or designee."
+"3","How often should they review and renew it?","1. The employee and manager should review and renew the Remote Work Agreement periodically, no less frequently than annually."
+"3","What if the employee later wants to move their remote workspace to a different city or state?","1. A remote employee must obtain approval from the appropriate senior leader or designee and the local senior HR Manager before relocating their remote workspace to a different city or state.
+2. A remote employee planning to move their remote work location to a different city or state must inform Stanford Benefits."
