@@ -1,0 +1,55 @@
+﻿"# Import the test cases you want to use to test your agent"
+"#"
+"# Limitations"
+"# - maximum of 100 questions"
+"# - maximum 1000 characters per question including spaces"
+"#"
+"# Imported columns"
+"# question - User question that the agent will answer."
+"# expectedResponse - Expected responses to run match, similarity and compare meaning test cases."
+"#"
+"# Test methods"
+"# - Test methods are not included in this template. You can configure test methods after importing the test cases."
+"# - Initially, the default test method will be added to the imported test set."
+"#"
+"# For more information, see the documentation."
+"#"
+"question","expectedResponse"
+"Which regular staff employees are eligible for paid holidays, and when does eligibility begin?","1. Regular staff employees appointed for at least six months on a continuing or fixed-term basis and for at least 20 hours per week are eligible for paid holidays starting on their first day of employment."
+"How are floating holidays credited and used by full-time and part-time employees?","1. Regular full-time employees receive 16 hours of floating holiday on January 1, or on their hire date if hired after January 1.
+2. Floating holidays may be taken on any day or partial day within that calendar year if the employee and supervisor mutually agree.
+3. Floating holiday hours for employees working less than full time are prorated based on their regularly scheduled work hours."
+"How often must an approved Remote Work Agreement be reviewed and renewed?","1. The manager and employee must review and renew the Remote Work Agreement every five years, and annual review is not required."
+"What approvals and signatures are required for an employee's Remote work arrangement?","1. The arrangement requires approval from the relevant Dean, Associate Dean, Vice or Associate Vice Provost, Vice or Associate Vice President, or designee.
+2. The arrangement also requires approval from the local senior HR Manager.
+3. The Remote Work Agreement must be signed by the employee, manager, local senior HR Manager, and the relevant Dean, Associate Dean, Vice or Associate Vice Provost, Vice or Associate Vice President, or designee."
+"Which employee complaints are covered by Stanford's formal Staff Grievance Process?","1. The process covers formal disciplinary corrective actions, such as written warnings placed in an employee's personnel file, and involuntary terminations, including layoffs."
+"What support person may an employee bring to a Grievance Advisory Board hearing, and is outside representation permitted?","1. The employee may choose one university employee as a support person for a Grievance Advisory Board hearing.
+2. The support person cannot be employed as an attorney.
+3. The support person must be willing and able to attend without impairing their own work duties, and their supervisor must approve.
+4. The Staff Grievance Process does not allow outside representation."
+"What appointment criteria give an employee regular status under the Definitions policy?","1. The standard appointment criterion for regular status is 100% FTE for at least twelve consecutive months."
+"How does the policy distinguish casual employees from temporary employees by appointment and work-hour limits?","1. Casual employees are appointed at less than 50% FTE and work no more than 980 hours during the calendar year across all job assignments.
+2. Temporary employees are appointed at 50% FTE or more for no longer than six consecutive months and work no more than 980 hours during that six-month period across all job assignments."
+"By when must the employee receive written notification of an accommodation determination?","1. The supervisor or human resources manager must provide written notification within 15 calendar days after receiving the completed request, including the requested documentation."
+"What information should an employee include in a written workplace accommodation request?","1. The request should identify the employee and include the department and supervisor, and describe the limitations caused by the condition rather than the underlying diagnosis.
+2. The request should identify the accommodation being requested.
+3. The request should briefly explain how the requested accommodation will enable the employee to perform the essential functions of the job."
+"What is the Rule of 75 for employees hired on or after January 1, 1992?","1. An employee hired on or after January 1, 1992 must have at least 10 years of benefits-eligible service and an age-plus-years-of-service total of at least 75 to qualify as an Official University Retiree."
+"How do Official University Retiree age-and-service eligibility rules differ for employees hired before versus on or after January 1, 1992?","1. An employee with a benefits-eligible hire date before January 1, 1992 may qualify by completing at least 10 years of benefits-eligible service and reaching age 55 at retirement.
+2. An employee with a benefits-eligible hire date before January 1, 1992 may alternatively qualify under the Rule of 75.
+3. An employee hired on or after January 1, 1992 must have at least 10 years of benefits-eligible service and an age-plus-years-of-service total of at least 75."
+"How much annual military training leave may a regular employee receive?","1. A regular employee may receive up to 30 working days of annual military training leave per year."
+"What conditions must an employee meet to retain reinstatement rights after military active service?","1. An employee retains reinstatement rights after military active service even if Stanford receives no advance notice of the service."
+"By when must a new or rehired employee complete Form I-9?","1. A new or rehired employee must complete Form I-9 by the end of their first day of employment or reemployment."
+"What is the employer-side Form I-9 review deadline, and how are the University's semi-monthly pay periods divided?","1. The hiring department or other university designee must review the original identity and work-authorization documents and complete the employer portion of Form I-9 within three business days of the employee's first day of employment.
+2. The first semi-monthly pay period runs from the 1st through the 15th of the month.
+3. The second semi-monthly pay period runs from the 16th through the last day of the month."
+"At what rate do contingent employees accrue sick time?","1. Contingent employees accrue one hour of sick time for every 30 hours worked."
+"When may contingent employees begin using sick time, and what annual use limit applies?","1. Contingent employees may begin using accrued sick time on the 90th calendar day after starting employment with the University.
+2. Sick time use is limited to 40 hours or five scheduled workdays each year of employment, whichever is greater.
+3. Sick time may be used only for an absence during the employee's scheduled work hours."
+"Where does the Smoke-Free Environment policy prohibit smoking on campus?","1. Smoking, including tobacco products and electronic smoking devices, is prohibited in enclosed buildings and facilities and during indoor or outdoor events on campus."
+"What rules apply to smoking in outdoor areas that are not designated as smoking-prohibited areas?","1. Smoking is generally permitted in outdoor areas unless the area is posted as smoking-prohibited or the smoking occurs during an organized event.
+2. Outdoor smoking in a non-prohibited area must be at least 30 feet from doorways, open windows, covered walkways, and ventilation systems.
+3. Vice Presidents, Vice Provosts, and Deans may designate certain existing courtyards or patios as smoking areas and must provide ashtrays there."
