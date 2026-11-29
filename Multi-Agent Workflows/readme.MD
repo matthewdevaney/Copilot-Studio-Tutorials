@@ -1,10 +1,10 @@
 ## Multi-Agent Workflows
 
-Youtube Video <br>
+Multi-Agent Workflows In Copilot Studio<br>
 🎥 Watch the Video:
 https://www.youtube.com/watch?v=gIlSJHRRoj0
 
-Written Tutorial <br>
+How To Build Multi-Agent Workflows In Copilot Studio<br>
 📕 Read the Blog:
 https://www.matthewdevaney.com/how-to-build-multi-agent-workflows-in-copilot-studio/
 
