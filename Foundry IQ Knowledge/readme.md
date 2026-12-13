@@ -1,10 +1,10 @@
 ## Connect Copilot Studio To Foundry IQ As Knowledge
 
-Video Name<br>
+[Video-Name-Here]
 🎥 Watch the Video:
 - COMING SOON -
 
-Blog Name<br>
+[Blog-Name-Goes-Here]
 📕 Read the Blog:
 - COMING SOON -
 
