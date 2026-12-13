@@ -9,4 +9,4 @@ Blog-Name-Goes-Here<br>
 - COMING SOON -
 
 Supporting Files
-* Foundry IQ Knowledge - PDF files to be uploaded to an Azure AI Search index
+* PDF Files - University policies to be uploaded to an Azure AI Search index
